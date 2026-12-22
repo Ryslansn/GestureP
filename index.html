@@ -30,7 +30,7 @@
 <div class="wrap">
 
   <h1>Gesture Pilot — Політика конфіденційності</h1>
-  <p class="muted">Чинна з: 23 червня 2026 р. · Розробник: Ryslansn · Контакт: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+  <p class="muted">Чинна з: 22 грудня 2026 р. · Розробник: Ryslansn · Контакт: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
 
   <p>Gesture Pilot — застосунок доступності для безконтактного керування телефоном за рухом руки перед фронтальною камерою. Ми створили його з принципом «приватність за замовчуванням». Ця політика пояснює, які дані застосунок використовує і які — ні.</p>
 
@@ -38,41 +38,64 @@
   <ul>
     <li>Усе розпізнавання руки відбувається <strong>повністю на пристрої</strong>.</li>
     <li>Зображення з камери <strong>не зберігаються, не передаються й нікуди не завантажуються</strong>.</li>
-    <li>Ми <strong>не збираємо персональних даних</strong> і не маємо серверів, що отримують ваші дані.</li>
-    <li>Застосунок <strong>не зчитує вміст екрана</strong>.</li>
+    <li>Застосунок <strong>не зчитує вміст екрана</strong> й не бачить, що ви робите в інших застосунках.</li>
+    <li>Облікових записів немає, а <strong>власних серверів у нас немає</strong>.</li>
+    <li>Статистику використання, звіти про збої та рекламу забезпечують <strong>сервіси Google</strong> — що саме вони отримують, описано нижче.</li>
   </ul>
 
   <h2>Камера</h2>
   <p>Камера використовується виключно для відстеження положення руки в реальному часі, поки сервіс керування запущено (і поки видно постійну нотифікацію). Кадри обробляються локально на пристрої моделлю MediaPipe Hand Landmarker і одразу відкидаються. Жоден кадр, фото чи відео не зберігається на пристрої та не надсилається третім сторонам чи нам.</p>
 
   <h2>Спеціальні можливості (Accessibility)</h2>
-  <p>Дозвіл «Спеціальні можливості» потрібен ЛИШЕ для виконання системних жестів (свайпів, «Назад», «Додому», регулювання гучності) — це єдиний дозволений в Android спосіб емулювати дотики по всій системі для hands-free керування. Застосунок <strong>не зчитує текст з екрана, не робить знімків екрана й не збирає вмісту</strong> інших застосунків.</p>
+  <p>Gesture Pilot — інструмент доступності для людей, яким важко торкатися екрана. Служба спеціальних можливостей потрібна лише для того, щоб <strong>виконувати ваші команди й показувати екранні кнопки</strong>:</p>
+  <ul>
+    <li>свайпи, натискання й подвійне натискання — за жестом руки, кнопкою, екранним пультом або автопрокруткою, яку ви самі вмикаєте й будь-коли зупиняєте;</li>
+    <li>системні дії: «Назад», «Додому», «Останні застосунки», сповіщення, блокування екрана, гучність, керування відтворенням;</li>
+    <li>знімок екрана, якщо ви призначили цю дію жесту: його робить і зберігає сам Android, застосунок цього зображення <strong>не отримує</strong>;</li>
+    <li>курсор, панель автопрокрутки й екранний пульт поверх інших застосунків.</li>
+  </ul>
+  <p>Якщо ви ввімкнули <strong>керування кнопками</strong>, служба реагує на кнопки гучності, гортання сторінок і стрілки (зокрема на Bluetooth-пультах). Усі інші клавіші передаються далі без змін, їх не записують і не зберігають. Доки керування кнопками вимкнено, служба не отримує натискань клавіш узагалі.</p>
+  <p>Застосунок <strong>не зчитує текст з екрана й не збирає вмісту</strong> інших застосунків.</p>
 
   <h2>Які дані зберігаються</h2>
   <ul>
-    <li><strong>Налаштування застосунку</strong> (чутливість, плавність, призначення жестів тощо) зберігаються <strong>локально на пристрої</strong> і не залишають його. Вони видаляються разом із застосунком.</li>
-    <li>Ми <strong>не</strong> збираємо ідентифікатори, контакти, місцезнаходження чи будь-які персональні дані.</li>
+    <li><strong>Налаштування й лічильники застосунку</strong> (чутливість, призначення жестів, режими, власна статистика жестів, час останнього використання) зберігаються <strong>на пристрої</strong>. Вони видаляються разом із застосунком. Якщо у вас увімкнено резервне копіювання Android, система може додати їх до вашої резервної копії в Google.</li>
+    <li>Ми <strong>не</strong> збираємо ім'я, електронну адресу, контакти чи точне місцезнаходження.</li>
   </ul>
 
   <h2>Мережа</h2>
-  <p>Інтернет використовується одноразово — щоб під час першого запуску завантажити модель розпізнавання (~6 МБ) із серверів Google. Під час цього запиту персональні дані не надсилаються.</p>
+  <p>Розпізнавання руки працює без інтернету: модель уже міститься в застосунку. Інтернет потрібен для покупок, перевірки оновлень, реклами, статистики та звітів про збої. Безкоштовна версія для запуску жестів потребує з'єднання, версія Pro — ні.</p>
 
   <h2>Покупки</h2>
-  <p>Необов'язкова разова покупка Pro обробляється сервісом <strong>Google Play Billing</strong>. Платіжні дані обробляє Google згідно з політикою Google; ми не отримуємо й не зберігаємо ваших платіжних реквізитів.</p>
+  <p>Необов'язкова версія Pro доступна як <strong>підписка (на місяць або рік)</strong> чи як <strong>разова покупка назавжди</strong>. Покупки обробляє <strong>Google Play Billing</strong>; керувати підпискою або скасувати її можна в Google Play. Платіжні дані обробляє Google згідно зі своєю політикою; ми не отримуємо й не зберігаємо ваших платіжних реквізитів.</p>
 
   <h2>Дозволи</h2>
   <ul>
     <li><code>CAMERA</code> — відстеження руки на пристрої.</li>
     <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_CAMERA</code> — тримати сервіс активним із видимою нотифікацією, поки ви ним користуєтесь.</li>
-    <li><code>POST_NOTIFICATIONS</code> — показувати обов'язкову нотифікацію про активну камеру.</li>
-    <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — одноразове завантаження моделі та перевірка з'єднання.</li>
+    <li><code>POST_NOTIFICATIONS</code> — показувати обов'язкову нотифікацію про активну камеру та необов'язкові нагадування.</li>
+    <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — сервіси Google, описані нижче, і перевірка з'єднання.</li>
+    <li><code>AD_ID</code> та пов'язані дозволи рекламних сервісів Android — показ реклами через Google AdMob.</li>
   </ul>
+
+  <h2>Сторонні сервіси</h2>
+  <p>Застосунок використовує сервіси Google. Вони можуть отримувати дані про використання застосунку, ідентифікатори пристрою та приблизний регіон (за IP-адресою) відповідно до політик Google. Ми бачимо лише узагальнені звіти.</p>
+  <ul>
+    <li><strong>Google Play Services</strong> — базова платформа для сервісів нижче та для покупок. <a href="https://policies.google.com/privacy">Політика конфіденційності Google</a> · <a href="https://policies.google.com/terms">Умови використання Google</a></li>
+    <li><strong>Google AdMob</strong> — необов'язкова реклама з винагородою. Її видно, лише якщо ви самі натиснете «Переглянути рекламу», щоб отримати годину без ліміту. AdMob може використовувати рекламний ідентифікатор Android та дані про взаємодію з рекламою. У версії Pro реклами немає. У ЄС, Великій Британії та Швейцарії застосунок перед рекламою запитує вашу згоду (форма Google User Messaging Platform); змінити вибір можна в налаштуваннях застосунку. <a href="https://policies.google.com/technologies/partner-sites">Як Google використовує дані</a> · <a href="https://support.google.com/admob/answer/6128543">Про персоналізацію реклами в AdMob</a></li>
+    <li><strong>Google Analytics for Firebase</strong> — статистика використання (наприклад, запуск жестів, увімкнення автопрокрутки, показ екрана Pro), модель пристрою, мова й країна. Події не містять вмісту екрана, зображень з камери чи контактів. <a href="https://firebase.google.com/support/privacy">Конфіденційність і безпека у Firebase</a></li>
+    <li><strong>Firebase Crashlytics</strong> — звіти про збої та зависання: тип помилки, стек викликів, модель пристрою, версії Android і застосунку. <a href="https://firebase.google.com/support/privacy">Конфіденційність і безпека у Firebase</a></li>
+  </ul>
+  <p>Скинути або видалити рекламний ідентифікатор можна в системних налаштуваннях: Налаштування → Google → Реклама.</p>
+
+  <h2>Сповіщення</h2>
+  <p>Застосунок може зрідка нагадати: завершити налаштування, що безкоштовні жести оновилися, про нову версію або після довгої перерви. Нагадування створюються на самому пристрої. Їх можна вимкнути в налаштуваннях застосунку або в системних налаштуваннях сповіщень.</p>
 
   <h2>Діти</h2>
   <p>Застосунок не призначений для дітей і не збирає свідомо даних від дітей.</p>
 
   <h2>Зміни</h2>
-  <p>Якщо ми додамо функції, що змінюють обробку даних (наприклад, рекламу), ми оновимо цю політику та дату вгорі до того, як такі функції стануть активними.</p>
+  <p>Якщо ми додамо функції, що змінюють обробку даних, ми оновимо цю політику та дату вгорі до того, як такі функції стануть активними.</p>
 
   <h2>Контакт</h2>
   <p>Питання щодо приватності: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
@@ -82,7 +105,7 @@
   <p class="lang">English version</p>
 
   <h1>Gesture Pilot — Privacy Policy</h1>
-  <p class="muted">Effective date: June 23, 2026 · Developer: Ryslansn · Contact: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+  <p class="muted">Effective date: December 22, 2026 · Developer: Ryslansn · Contact: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
 
   <p>Gesture Pilot is an accessibility app for touch-free phone control using hand movement in front of the front camera. It is built privacy-first. This policy explains what data the app uses — and what it does not.</p>
 
@@ -90,41 +113,64 @@
   <ul>
     <li>All hand recognition runs <strong>entirely on your device</strong>.</li>
     <li>Camera frames are <strong>never stored, transmitted, or uploaded</strong>.</li>
-    <li>We <strong>collect no personal data</strong> and operate no servers that receive your data.</li>
-    <li>The app <strong>does not read screen content</strong>.</li>
+    <li>The app <strong>does not read screen content</strong> and does not see what you do in other apps.</li>
+    <li>There are no accounts, and <strong>we operate no servers of our own</strong>.</li>
+    <li>Usage statistics, crash reports and ads are provided by <strong>Google services</strong>; what they receive is described below.</li>
   </ul>
 
   <h2>Camera</h2>
   <p>The camera is used solely to track your hand position in real time while the control service is running (with a persistent notification visible). Frames are processed locally on-device by the MediaPipe Hand Landmarker and immediately discarded. No frame, photo, or video is stored on the device or sent to us or any third party.</p>
 
   <h2>Accessibility service</h2>
-  <p>The Accessibility permission is used ONLY to perform system gestures (swipes, Back, Home, volume) — the only Android-sanctioned way to emulate touches system-wide for hands-free control. The app <strong>does not read on-screen text, take screenshots, or collect content</strong> from other apps.</p>
+  <p>Gesture Pilot is an accessibility tool for people who find it hard to touch the screen. The accessibility service is used only to <strong>carry out your commands and to show the on-screen controls</strong>:</p>
+  <ul>
+    <li>swipes, taps and double taps — made by a hand gesture, a button, the on-screen remote, or auto-scroll, which you start yourself and can stop at any time;</li>
+    <li>system actions: Back, Home, Recents, notifications, screen lock, volume and media playback;</li>
+    <li>a screenshot, if you assigned that action to a gesture: Android itself takes and saves it, and the app <strong>never receives</strong> the image;</li>
+    <li>the cursor, the auto-scroll panel and the on-screen remote shown over other apps.</li>
+  </ul>
+  <p>If you turn on <strong>button control</strong>, the service reacts to the volume, page and arrow keys (including those on Bluetooth remotes). Every other key is passed on unchanged and is never recorded or stored. While button control is off, the service receives no key presses at all.</p>
+  <p>The app <strong>does not read on-screen text or collect content</strong> from other apps.</p>
 
   <h2>Data stored</h2>
   <ul>
-    <li><strong>App settings</strong> (sensitivity, smoothing, gesture mappings, etc.) are stored <strong>locally on the device</strong> and never leave it. They are removed when the app is uninstalled.</li>
-    <li>We do <strong>not</strong> collect identifiers, contacts, location, or any personal data.</li>
+    <li><strong>App settings and counters</strong> (sensitivity, gesture mappings, modes, your own gesture statistics, the time of last use) are stored <strong>on the device</strong> and are removed when the app is uninstalled. If Android backup is turned on, the system may include them in your own Google backup.</li>
+    <li>We do <strong>not</strong> collect your name, email address, contacts, or precise location.</li>
   </ul>
 
   <h2>Network</h2>
-  <p>The internet is used once — to download the recognition model (~6 MB) from Google's servers on first launch. No personal data is sent during this request.</p>
+  <p>Hand recognition works without the internet: the model is part of the app. The internet is used for purchases, update checks, ads, statistics and crash reports. The free version needs a connection to start gestures; Pro does not.</p>
 
   <h2>Purchases</h2>
-  <p>The optional one-time Pro purchase is processed by <strong>Google Play Billing</strong>. Payment information is handled by Google under Google's policies; we never receive or store your payment details.</p>
+  <p>The optional Pro version is available as a <strong>subscription (monthly or yearly)</strong> or as a <strong>one-time purchase that is yours forever</strong>. Purchases are processed by <strong>Google Play Billing</strong>; you can manage or cancel a subscription in Google Play. Payment information is handled by Google under Google's policies; we never receive or store your payment details.</p>
 
   <h2>Permissions</h2>
   <ul>
     <li><code>CAMERA</code> — on-device hand tracking.</li>
     <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_CAMERA</code> — keep the service running with a visible notification while in use.</li>
-    <li><code>POST_NOTIFICATIONS</code> — show the mandatory active-camera notification.</li>
-    <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — one-time model download and connection check.</li>
+    <li><code>POST_NOTIFICATIONS</code> — show the mandatory active-camera notification and optional reminders.</li>
+    <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — the Google services described below and the connection check.</li>
+    <li><code>AD_ID</code> and the related Android advertising permissions — showing ads through Google AdMob.</li>
   </ul>
+
+  <h2>Third-party services</h2>
+  <p>The app uses Google services. They may receive app usage data, device identifiers and your approximate region (from the IP address) under Google's own policies. We only see aggregated reports.</p>
+  <ul>
+    <li><strong>Google Play Services</strong> — the underlying platform for the services below and for purchases. <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/terms">Google Terms of Service</a></li>
+    <li><strong>Google AdMob</strong> — optional rewarded advertising. An ad is shown only if you tap "Watch Ad" yourself to get an hour without the limit. AdMob may use the Android Advertising ID and ad interaction data. There are no ads in Pro. In the EU, the UK and Switzerland the app asks for your consent before showing ads (Google's User Messaging Platform form); you can change your choice in the app's settings. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a> · <a href="https://support.google.com/admob/answer/6128543">About ads personalisation in AdMob</a></li>
+    <li><strong>Google Analytics for Firebase</strong> — usage statistics (for example, gestures starting, auto-scroll being turned on, or the Pro screen being shown), device model, language and country. Events contain no screen content, camera imagery or contacts. <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+    <li><strong>Firebase Crashlytics</strong> — reports of crashes and freezes: the error type, call stack, device model, and Android and app versions. <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+  </ul>
+  <p>You can reset or delete your Android Advertising ID in system settings: Settings → Google → Ads.</p>
+
+  <h2>Notifications</h2>
+  <p>The app may occasionally show a reminder: to finish setup, that your free gestures have been refilled, about a new version, or after a long break. Reminders are created on the device itself. You can turn them off in the app's settings or in the system notification settings.</p>
 
   <h2>Children</h2>
   <p>The app is not directed to children and does not knowingly collect data from children.</p>
 
   <h2>Changes</h2>
-  <p>If we add features that change data handling (for example, advertising), we will update this policy and the date above before those features become active.</p>
+  <p>If we add features that change data handling, we will update this policy and the date above before those features become active.</p>
 
   <h2>Contact</h2>
   <p>Privacy questions: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
